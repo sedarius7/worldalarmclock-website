@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>World Alarm Clock for Mac</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A free Mac alarm for business travelers. It rings on local time in the city you choose, even if your Mac is still on home time.">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://worldalarmclock.com/">
+<meta property="og:title" content="World Alarm Clock for Mac">
+<meta property="og:description" content="Wake up on local time. Make the meeting. A free alarm for your Mac.">
+<meta property="og:url" content="https://worldalarmclock.com/">
+<meta property="og:image" content="https://worldalarmclock.com/images/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32"><link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="hero">
+  <header class="wrap top">
+    <a class="brand" href="index.html"><img src="images/icon.svg" alt="" width="40" height="40">World Alarm Clock</a>
+    <nav aria-label="Main"><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  </header>
+  <main id="main" class="wrap show">
+    <div>
+      <h1>Wake up on<br>local time.<br>Make the meeting.</h1>
+      <p>World Alarm Clock is a free Mac alarm for business travelers. Choose the city you are in, and it rings on that city’s time, even if your Mac is still on home time.</p>
+      <p class="soon"><strong>Coming soon to the Mac App Store</strong>Requires macOS 14 or later. The alarm rings while your Mac is awake and the app is open. <a href="#needs">What to check before you sleep</a></p>
+    </div>
+    <canvas id="clock" width="960" height="600" role="img" aria-label="World Alarm Clock showing the time in London"></canvas>
+  </main>
+  <fieldset class="wrap faces"><legend>Choose from ten clock faces</legend><div id="faces"></div></fieldset>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Check the time at home before you call</h2>
+    <p class="lead">Drag across the colors to compare cities at any time of day. In the app, you can add up to six cities and set the alarm for the time you find.</p>
+    <div class="bands" id="bands"><input id="pick" type="range" min="0" max="1425" step="15" aria-label="Time in London"></div>
+    <div class="say"><p id="say" aria-live="polite"></p><button type="button" id="now" hidden>Back to now</button></div>
+  </div>
+</section>
+
+<section class="alarm">
+  <div class="wrap">
+    <div class="ring" role="img" aria-label="The ringing screen, with the time, a Snooze button and a Stop button"><div><p>Alarm</p><strong>6:40<small id="half">am</small></strong><span><b>Snooze 9 min</b><b>Stop</b></span></div></div>
+    <div>
+      <h2>Set your alarm</h2>
+      <dl>
+        <div><dt>City</dt><dd>Local time in the city you choose</dd></div>
+        <div><dt>Days</dt><dd>Once, or on any days of the week</dd></div>
+        <div><dt>Sound</dt><dd>Soft bells, Marimba, Harp or Classic</dd></div>
+        <div><dt>Snooze</dt><dd>5, 9 or 15 minutes, or off</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="needs" id="needs">
+  <div class="wrap">
+    <div>
+      <h2>Before you sleep</h2>
+      <p>The alarm rings only when your Mac is awake and World Alarm Clock is open. For a flight or meeting you cannot miss, set an alarm on your phone too.</p>
+    </div>
+    <ul>
+      <li><h3>Leave the lid open and the charger in</h3>Closing the lid puts your Mac to sleep.</li>
+      <li><h3>Leave the app open</h3>You can close its window, but do not quit the app.</li>
+      <li><h3>Leave “Keep Mac awake” on</h3>This setting prevents sleep while the alarm is on.</li>
+      <li><h3>Check the sound</h3>When you use the app before bed, it warns you if the battery is low or the sound is off.</li>
+    </ul>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>World Alarm Clock</span><nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav></div></footer>
+<script src="land.js"></script>
+<script src="faces.js"></script>
+<script src="home.js"></script>
+</body>
+</html>
